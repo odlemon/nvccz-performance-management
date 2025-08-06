@@ -1,0 +1,194 @@
+/* RoleModal.module.css */
+
+.dropdownMenu {
+  max-height: 500px !important; /* Set a max height */
+  overflow-y: auto !important; /* Enable vertical scrolling */
+}
+
+.scrollableContent {
+  max-height: 107px !important; /* Adjust based on the desired number of items */
+  overflow-y: auto !important; /* Enable scrolling */
+}
+
+
+@media (max-width: 640px) {
+.modal {
+    width: 75px !important;
+    max-width: 64rem; 
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    position: relative;
+  }
+  
+  .modalCloseButton {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #ff5a5a;
+    transition: color 0.3s ease;
+  }
+  
+  .modalCloseButton:hover {
+    color: #ff1a1a;
+  }
+  
+  .modalContent {
+    padding: 1.5rem;
+  }
+  
+  .modalInput {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.3s ease;
+  }
+  
+  .modalInput:focus {
+    border-color: #3182ce;
+    outline: none;
+  }
+  
+  .modalButton {
+    background-color: #3182ce;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .modalButton:hover {
+    background-color: #2b6cb0;
+  }
+  
+  .modalPermissions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  
+  @media (max-width: 768px) {
+    .modalWrapper {
+      width: 90%;
+      padding: 1rem;
+    }
+  
+    .modalPermissions {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+
+
+
+
+/* RoleModal.module.css */
+
+/* General modal and dropdown styles */
+.modal {
+  max-height: 80vh; /* Allow modal to take up to 80% of the viewport height */
+  overflow: hidden; /* Hide overflow from the entire modal */
+  background-color: #fff;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.modalCloseButton {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #ff5a5a;
+  transition: color 0.3s ease;
+}
+
+.modalCloseButton:hover {
+  color: #ff1a1a;
+}
+
+.modalContent {
+  padding: 1rem;
+  overflow-y: auto; /* Make content scrollable */
+  max-height: 70vh; /* Limit the height of the content area */
+}
+
+.dropdownMenu {
+  max-height: 500px !important; /* Set a max height for dropdown */
+  overflow-y: auto !important; /* Enable vertical scrolling */
+}
+
+.scrollableContent {
+  max-height: 107px !important; /* Adjust based on the desired number of items */
+  overflow-y: auto !important; /* Enable scrolling */
+}
+
+/* For screens 640px and below (small screens) */
+@media (max-width: 640px) {
+  .modal {
+    width: 90% !important; /* Ensure modal takes up a larger portion of the screen */
+    max-width: 100%;
+    padding: 1rem;
+  }
+
+  .modalContent {
+    padding: 1rem;
+    max-height: 55vh; /* Reduce the scrollable content height for small screens */
+  }
+
+  .modalInput {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px; /* Adjust font size for small screens */
+  }
+
+  .modalButton {
+    background-color: #3182ce;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    font-size: 14px; /* Adjust button font size for smaller screens */
+  }
+
+  .modalPermissions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .modalWrapper {
+    width: 95%;
+    padding: 1rem;
+  }
+}
+
+/* For larger screens (768px and up) */
+@media (max-width: 768px) {
+  .modalContent {
+    max-height: 60vh; /* Slightly increased height for content on medium screens */
+  }
+
+  .modalPermissions {
+    grid-template-columns: 1fr 1fr; /* Two columns for permissions on medium screens */
+  }
+
+  .modalInput {
+    font-size: 16px;
+  }
+
+  .modalButton {
+    padding: 0.75rem 2rem; /* Larger button size for better touch targets */
+  }
+}
+

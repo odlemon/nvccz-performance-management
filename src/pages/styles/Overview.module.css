@@ -1,0 +1,22 @@
+.button {
+    /* Add any specific styles for the button */
+}
+
+.dropdown {
+    max-height: 15rem; /* Set a maximum height */
+    overflow-y: auto !important; /* Enable vertical scrolling */
+    /* Optional styling */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dropdownItem {
+    /* Add any specific styles for dropdown items */
+    transition: background-color 0.2s;
+    font-size: 0.675rem; /* Adjust font size (e.g., Tailwind's text-sm) */
+    /* You can also add padding or margins if needed */
+}
+
+/* Optional hover effect */
+.dropdownItem:hover {
+    background-color: #f3f4f6; /* Tailwind's gray-100 */
+}
